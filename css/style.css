@@ -231,10 +231,45 @@ body {
 }
 
 .print-hen {
-  fill: #f0d36a;
-  stroke: #8a5a18;
-  stroke-width: 1;
-  opacity: 0.95;
+  opacity: 0.98;
+}
+
+.print-hen-body {
+  fill: #efe4c4;
+}
+
+.print-hen-wing {
+  fill: #c9b48a;
+}
+
+.print-hen-head {
+  fill: #f3ead0;
+}
+
+.print-hen-tail {
+  fill: #b08958;
+}
+
+.print-hen-comb {
+  fill: #c92e2a;
+}
+
+.print-hen-beak {
+  fill: #d9922c;
+}
+
+.print-hen-spot {
+  fill: #8a6a3a;
+}
+
+.print-hen-eye {
+  fill: #1a2112;
+}
+
+.print-hen-leg {
+  fill: none;
+  stroke: #c98430;
+  stroke-width: 1.4;
 }
 
 .print-house {
