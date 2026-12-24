@@ -288,9 +288,50 @@ body {
   stroke-width: 1.4;
 }
 
-.print-wolf {
-  fill: #6d7a52;
-  opacity: 0.18;
+.wolf-fur {
+  fill: #6a655c;
+}
+
+.wolf-fur-dark {
+  fill: #45423c;
+}
+
+.wolf-saddle {
+  fill: #3d3a35;
+}
+
+.wolf-belly {
+  fill: #d2c8b6;
+}
+
+.wolf-ear-in {
+  fill: #8d7168;
+}
+
+.wolf-nose,
+.wolf-eye {
+  fill: #1b1916;
+}
+
+.wolf-shine {
+  fill: #efe8d8;
+}
+
+.wolf-mouth,
+.wolf-brow,
+.wolf-handle {
+  fill: none;
+  stroke: #1b1916;
+  stroke-width: 1.2;
+}
+
+.wolf-handle {
+  stroke: #5a3a1c;
+  stroke-width: 2.2;
+}
+
+.wolf-basket {
+  fill: #8a5a2b;
 }
 
 .print-grass {
@@ -311,6 +352,14 @@ body {
 
 .seg.on {
   opacity: 0.92;
+}
+
+.seg[id^="wolf-"] {
+  opacity: 0;
+}
+
+.seg[id^="wolf-"].on {
+  opacity: 0.98;
 }
 
 .seg.blink {
