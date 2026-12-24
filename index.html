@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="et">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nu, pogodi! — hunt korjab mune</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="intro">
+        <h1>Nu, pogodi!</h1>
+        <p>Hunt püüab korviga mune, mis veerevad kanakuutidest alla. Kolm katkist muna ja mäng on läbi.</p>
+      </header>
+
+      <section class="device" aria-label="Käsimäng Nu, pogodi!">
+        <div class="device-top">
+          <div class="brand">
+            <div class="brand-mark">IM</div>
+            <span>Электроника</span>
+          </div>
+          <div class="title-print">НУ, ПОГОДИ!</div>
+        </div>
+
+        <div class="sys">
+          <button class="sys-btn" data-action="time" type="button">ВРЕМЯ</button>
+          <div class="tiny-row">
+            <button class="tiny-btn" data-action="set-time" type="button" title="Sea kellaaeg" aria-label="Sea kellaaeg"></button>
+            <button class="tiny-btn" data-action="set-alarm" type="button" title="Sea äratus" aria-label="Sea äratus"></button>
+          </div>
+        </div>
+
+        <div class="device-main">
+          <div class="pad">
+            <button class="pad-btn" data-pos="LT" type="button" aria-label="Korv vasakule üles"></button>
+            <button class="pad-btn" data-pos="LM" type="button" aria-label="Korv vasakule keskele"></button>
+            <button class="pad-btn" data-pos="LB" type="button" aria-label="Korv vasakule alla"></button>
+          </div>
+
+          <div class="screen-wrap">
+            <svg class="lcd" id="lcd" viewBox="0 0 420 300" role="img" aria-label="Mänguekraan">
+              <g class="print-layer">
+                <rect class="print-grass" x="0" y="236" width="420" height="64" />
+                <circle class="print-flower" cx="92" cy="252" r="3" />
+                <circle class="print-flower" cx="328" cy="252" r="3" />
+                <path class="print-roof" d="M16 40 L48 16 L80 40 Z" />
+                <rect class="print-house" x="20" y="40" width="56" height="46" />
+                <rect class="print-window" x="36" y="50" width="24" height="22" />
+
+                <g class="print-hen">
+                  <ellipse cx="40" cy="108" rx="12" ry="8" />
+                  <circle cx="51" cy="101" r="5.5" />
+                  <path d="M56 101 l7 2 -7 2 z" fill="#d9782a" />
+                  <path d="M34 102 l-4 -8 8 4 z" />
+                </g>
+                <g class="print-hen">
+                  <ellipse cx="40" cy="152" rx="12" ry="8" />
+                  <circle cx="51" cy="145" r="5.5" />
+                  <path d="M56 145 l7 2 -7 2 z" fill="#d9782a" />
+                  <path d="M34 146 l-4 -8 8 4 z" />
+                </g>
+                <g class="print-hen">
+                  <ellipse cx="40" cy="196" rx="12" ry="8" />
+                  <circle cx="51" cy="189" r="5.5" />
+                  <path d="M56 189 l7 2 -7 2 z" fill="#d9782a" />
+                  <path d="M34 190 l-4 -8 8 4 z" />
+                </g>
+                <g class="print-hen">
+                  <ellipse cx="380" cy="108" rx="12" ry="8" />
+                  <circle cx="369" cy="101" r="5.5" />
+                  <path d="M364 101 l-7 2 7 2 z" fill="#d9782a" />
+                  <path d="M386 102 l4 -8 -8 4 z" />
+                </g>
+                <g class="print-hen">
+                  <ellipse cx="380" cy="152" rx="12" ry="8" />
+                  <circle cx="369" cy="145" r="5.5" />
+                  <path d="M364 145 l-7 2 7 2 z" fill="#d9782a" />
+                  <path d="M386 146 l4 -8 -8 4 z" />
+                </g>
+                <g class="print-hen">
+                  <ellipse cx="380" cy="196" rx="12" ry="8" />
+                  <circle cx="369" cy="189" r="5.5" />
+                  <path d="M364 189 l-7 2 7 2 z" fill="#d9782a" />
+                  <path d="M386 190 l4 -8 -8 4 z" />
+                </g>
+
+                <path class="print-coop" d="M24 116 h38 l-5 20 h-28 z" />
+                <path class="print-coop" d="M24 160 h38 l-5 20 h-28 z" />
+                <path class="print-coop" d="M24 204 h38 l-5 20 h-28 z" />
+                <path class="print-coop" d="M358 116 h38 l5 20 h-28 z" />
+                <path class="print-coop" d="M358 160 h38 l5 20 h-28 z" />
+                <path class="print-coop" d="M358 204 h38 l5 20 h-28 z" />
+
+                <path class="print" d="M66 112 C112 112, 136 124, 158 136" />
+                <path class="print" d="M66 156 C114 156, 136 158, 158 162" />
+                <path class="print" d="M66 200 C114 200, 136 192, 158 186" />
+                <path class="print" d="M354 112 C308 112, 284 124, 262 136" />
+                <path class="print" d="M354 156 C306 156, 284 158, 262 162" />
+                <path class="print" d="M354 200 C306 200, 284 192, 262 186" />
+                <ellipse class="print-wolf" cx="210" cy="196" rx="30" ry="38" />
+              </g>
+
+              <g id="segments">
+                <g id="hare" class="seg">
+                  <ellipse cx="48" cy="62" rx="9" ry="8" />
+                  <ellipse cx="42" cy="48" rx="2.6" ry="9" transform="rotate(-12 42 48)" />
+                  <ellipse cx="52" cy="47" rx="2.6" ry="9" transform="rotate(10 52 47)" />
+                  <circle cx="45" cy="61" r="1.4" fill="#b7c97a" />
+                  <path d="M56 64 h12 v5 h-10 z" />
+                  <circle cx="70" cy="70" r="3.2" />
+                </g>
+
+                <g id="wolf-LT" class="seg">
+                  <path d="M198 158 l-8 -18 14 10 z" />
+                  <path d="M214 156 l6 -18 4 16 z" />
+                  <ellipse cx="206" cy="168" rx="15" ry="13" />
+                  <path d="M192 170 l-16 3 15 7 z" />
+                  <circle cx="200" cy="165" r="1.6" fill="#b7c97a" />
+                  <ellipse cx="214" cy="202" rx="18" ry="24" />
+                  <path d="M198 196 h30 v14 h-30 z" />
+                  <path d="M204 222 l-4 16 h8 l2 -16 z" />
+                  <path d="M220 222 l6 16 h8 l-6 -16 z" />
+                  <path d="M196 184 l-28 -28 -8 6 26 26 z" />
+                  <path d="M134 128 h28 l-4 16 h-20 z" />
+                  <path d="M138 128 q10 -10 20 0" fill="none" stroke="#1a2112" stroke-width="2.2" />
+                </g>
+                <g id="wolf-LM" class="seg">
+                  <path d="M198 158 l-8 -18 14 10 z" />
+                  <path d="M214 156 l6 -18 4 16 z" />
+                  <ellipse cx="206" cy="168" rx="15" ry="13" />
+                  <path d="M192 170 l-16 3 15 7 z" />
+                  <circle cx="200" cy="165" r="1.6" fill="#b7c97a" />
+                  <ellipse cx="214" cy="202" rx="18" ry="24" />
+                  <path d="M198 196 h30 v14 h-30 z" />
+                  <path d="M204 222 l-4 16 h8 l2 -16 z" />
+                  <path d="M220 222 l6 16 h8 l-6 -16 z" />
+                  <path d="M196 190 l-34 -8 -2 8 34 8 z" />
+                  <path d="M134 154 h28 l-4 16 h-20 z" />
+                  <path d="M138 154 q10 -10 20 0" fill="none" stroke="#1a2112" stroke-width="2.2" />
+                </g>
+                <g id="wolf-LB" class="seg">
+                  <path d="M198 158 l-8 -18 14 10 z" />
+                  <path d="M214 156 l6 -18 4 16 z" />
+                  <ellipse cx="206" cy="168" rx="15" ry="13" />
+                  <path d="M192 170 l-16 3 15 7 z" />
+                  <circle cx="200" cy="165" r="1.6" fill="#b7c97a" />
+                  <ellipse cx="214" cy="202" rx="18" ry="24" />
+                  <path d="M198 196 h30 v14 h-30 z" />
+                  <path d="M204 222 l-4 16 h8 l2 -16 z" />
+                  <path d="M220 222 l6 16 h8 l-6 -16 z" />
+                  <path d="M196 196 l-30 18 -6 -7 28 -18 z" />
+                  <path d="M134 180 h28 l-4 16 h-20 z" />
+                  <path d="M138 180 q10 -10 20 0" fill="none" stroke="#1a2112" stroke-width="2.2" />
+                </g>
+                <g id="wolf-RT" class="seg">
+                  <path d="M222 158 l8 -18 -14 10 z" />
+                  <path d="M206 156 l-6 -18 -4 16 z" />
+                  <ellipse cx="214" cy="168" rx="15" ry="13" />
+                  <path d="M228 170 l16 3 -15 7 z" />
+                  <circle cx="220" cy="165" r="1.6" fill="#b7c97a" />
+                  <ellipse cx="206" cy="202" rx="18" ry="24" />
+                  <path d="M192 196 h30 v14 h-30 z" />
+                  <path d="M200 222 l-6 16 h8 l4 -16 z" />
+                  <path d="M216 222 l4 16 h8 l-2 -16 z" />
+                  <path d="M224 184 l28 -28 8 6 -26 26 z" />
+                  <path d="M258 128 h28 l-4 16 h-20 z" />
+                  <path d="M262 128 q10 -10 20 0" fill="none" stroke="#1a2112" stroke-width="2.2" />
+                </g>
+                <g id="wolf-RM" class="seg">
+                  <path d="M222 158 l8 -18 -14 10 z" />
+                  <path d="M206 156 l-6 -18 -4 16 z" />
+                  <ellipse cx="214" cy="168" rx="15" ry="13" />
+                  <path d="M228 170 l16 3 -15 7 z" />
+                  <circle cx="220" cy="165" r="1.6" fill="#b7c97a" />
+                  <ellipse cx="206" cy="202" rx="18" ry="24" />
+                  <path d="M192 196 h30 v14 h-30 z" />
+                  <path d="M200 222 l-6 16 h8 l4 -16 z" />
+                  <path d="M216 222 l4 16 h8 l-2 -16 z" />
+                  <path d="M224 190 l34 -8 2 8 -34 8 z" />
+                  <path d="M258 154 h28 l-4 16 h-20 z" />
+                  <path d="M262 154 q10 -10 20 0" fill="none" stroke="#1a2112" stroke-width="2.2" />
+                </g>
+                <g id="wolf-RB" class="seg">
+                  <path d="M222 158 l8 -18 -14 10 z" />
+                  <path d="M206 156 l-6 -18 -4 16 z" />
+                  <ellipse cx="214" cy="168" rx="15" ry="13" />
+                  <path d="M228 170 l16 3 -15 7 z" />
+                  <circle cx="220" cy="165" r="1.6" fill="#b7c97a" />
+                  <ellipse cx="206" cy="202" rx="18" ry="24" />
+                  <path d="M192 196 h30 v14 h-30 z" />
+                  <path d="M200 222 l-6 16 h8 l4 -16 z" />
+                  <path d="M216 222 l4 16 h8 l-2 -16 z" />
+                  <path d="M224 196 l30 18 6 -7 -28 -18 z" />
+                  <path d="M258 180 h28 l-4 16 h-20 z" />
+                  <path d="M262 180 q10 -10 20 0" fill="none" stroke="#1a2112" stroke-width="2.2" />
+                </g>
+
+                <g id="eggs"></g>
+
+                <g id="break-L" class="seg">
+                  <ellipse cx="168" cy="248" rx="11" ry="5" />
+                  <path d="M158 248 l7 -8 4 8 7 -8 5 8" fill="none" stroke="#1a2112" stroke-width="2" />
+                </g>
+                <g id="break-R" class="seg">
+                  <ellipse cx="252" cy="248" rx="11" ry="5" />
+                  <path d="M242 248 l7 -8 4 8 7 -8 5 8" fill="none" stroke="#1a2112" stroke-width="2" />
+                </g>
+
+                <g id="chick-run" class="seg">
+                  <ellipse cx="176" cy="252" rx="8" ry="6" />
+                  <circle cx="185" cy="246" r="4" />
+                  <path d="M170 257 l-6 6 M180 258 l5 6" fill="none" stroke="#1a2112" stroke-width="2" />
+                </g>
+
+                <g id="miss-0" class="seg">
+                  <ellipse cx="86" cy="268" rx="8" ry="6" />
+                  <circle cx="94" cy="262" r="4" />
+                  <path d="M98 262 l5 1 -5 2 z" />
+                </g>
+                <g id="miss-1" class="seg">
+                  <ellipse cx="116" cy="268" rx="8" ry="6" />
+                  <circle cx="124" cy="262" r="4" />
+                  <path d="M128 262 l5 1 -5 2 z" />
+                </g>
+                <g id="miss-2" class="seg">
+                  <ellipse cx="146" cy="268" rx="8" ry="6" />
+                  <circle cx="154" cy="262" r="4" />
+                  <path d="M158 262 l5 1 -5 2 z" />
+                </g>
+
+                <g id="digits"></g>
+                <g id="colon" class="seg">
+                  <circle cx="318" cy="48" r="2.4" />
+                  <circle cx="318" cy="64" r="2.4" />
+                </g>
+                <g id="ampm" class="seg">
+                  <text x="292" y="36" font-size="10" font-family="monospace">AM</text>
+                </g>
+                <g id="alarm-icon" class="seg">
+                  <path d="M368 28 a10 10 0 0 1 20 0 v4 h-20 z" />
+                  <rect x="366" y="32" width="24" height="4" />
+                  <circle cx="378" cy="40" r="2.2" />
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <div class="pad">
+            <button class="pad-btn" data-pos="RT" type="button" aria-label="Korv paremale üles"></button>
+            <button class="pad-btn" data-pos="RM" type="button" aria-label="Korv paremale keskele"></button>
+            <button class="pad-btn" data-pos="RB" type="button" aria-label="Korv paremale alla"></button>
+          </div>
+        </div>
+
+        <div class="device-bottom">
+          <span></span>
+          <div class="model">ЭЛЕКТРОНИКА ИМ 02</div>
+        </div>
+      </section>
+
+      <p class="status-line" id="status">Vajuta nooleklahvi, et mängu alustada.</p>
+
+      <div class="tools">
+        <button class="tool-btn" id="mute-btn" type="button" aria-pressed="false">Heli sees</button>
+        <button class="tool-btn" id="alarm-btn" type="button" aria-pressed="false">Äratus väljas</button>
+      </div>
+
+      <section class="help">
+        <h2>Kuidas mängida</h2>
+        <ul>
+          <li>Liiguta hunti nooleklahvidega: <kbd>←</kbd> ja <kbd>→</kbd> vahetavad poolt, <kbd>↑</kbd> ja <kbd>↓</kbd> liigutavad korvi üles ja alla.</li>
+          <li>Kummalgi pool on kolm renni. Püütud muna annab punkti.</li>
+          <li>Kui jänes vaatab aknast ja muna kukub, läheb katki vaid pool elu. Kolm täit trahvi lõpetavad mängu.</li>
+          <li>200 ja 500 punkti pealt kustuvad trahvid. Iga saja punkti järel tempo korraks aeglustub.</li>
+          <li><kbd>T</kbd> näitab kella. <kbd>M</kbd> lülitab heli.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="js/audio.js"></script>
+    <script src="js/game.js"></script>
+  </body>
+</html>
